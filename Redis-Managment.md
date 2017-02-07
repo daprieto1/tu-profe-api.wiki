@@ -1,1 +1,12 @@
-Welcome to the tu-profe-api wiki!
+start
+```
+sudo systemctl start redis
+```
+stop
+```
+sudo systemctl stop redis
+```
+restart
+```
+sudo systemctl restart redis
+```
